@@ -7,16 +7,81 @@
             background-color: #002147;
             color: white;
             text-align: center;
-            font-family: Arial;
-            margin-top: 150px;
+            font-family: Arial, sans-serif;
+            margin: 40px;
         }
+
         h1 {
             font-size: 40px;
         }
+
+        h2 {
+            margin-top: 40px;
+        }
+
+        table {
+            margin: auto;
+            margin-top: 20px;
+            border-collapse: collapse;
+            width: 80%;
+            background-color: white;
+            color: black;
+        }
+
+        th, td {
+            padding: 10px;
+            border: 1px solid #ccc;
+        }
+
+        th {
+            background-color: #f2f2f2;
+        }
     </style>
 </head>
+
 <body>
+
     <h1>Sistema de Inscripciones TESE</h1>
     <h2>Próximamente en la Nube ☁️</h2>
+
+    <h2>3. Tabla de costos mensuales estimados</h2>
+
+    <table>
+        <tr>
+            <th>Servicio</th>
+            <th>Configuración</th>
+            <th>Costo mensual (USD)</th>
+        </tr>
+        <tr>
+            <td>EC2 (2 instancias)</td>
+            <td>t3.micro</td>
+            <td>$18</td>
+        </tr>
+        <tr>
+            <td>Application Load Balancer</td>
+            <td>1 ALB</td>
+            <td>$20</td>
+        </tr>
+        <tr>
+            <td>RDS MySQL</td>
+            <td>db.t3.micro</td>
+            <td>$15</td>
+        </tr>
+        <tr>
+            <td>RDS Storage</td>
+            <td>20 GB SSD</td>
+            <td>$2</td>
+        </tr>
+        <tr>
+            <td>Transferencia de datos</td>
+            <td>100 GB aprox</td>
+            <td>$9</td>
+        </tr>
+        <tr>
+            <th colspan="2">Total Estimado</th>
+            <th>$64 USD</th>
+        </tr>
+    </table>
+
 </body>
 </html>
